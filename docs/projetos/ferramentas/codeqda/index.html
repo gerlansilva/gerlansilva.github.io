@@ -2,13 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Gerlan Silva">
 
-<title>Codificando – Gerlan Silva</title>
+<title>CodeQDA – Gerlan Silva</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -45,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-65daa6021da3d275df31f10c927cc87e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-8cd7645ce19ef2ddea04d62d3cbf6ed7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-65daa6021da3d275df31f10c927cc87e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-e4ea6cb25cd3f209f6a6a1f42a7ffdc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-9b4a8544f31a0e0eeccd02777d22dd7a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-e4ea6cb25cd3f209f6a6a1f42a7ffdc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -90,9 +90,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../../../styles.css">
-<meta property="og:title" content="Codificando – Gerlan Silva">
-<meta property="og:description" content="CAQDAS local para análise qualitativa de dados.">
-<meta property="og:image" content="https://gerlansilva.github.io/projetos/ferramentas/codificando/cover.jpg">
+<meta property="og:title" content="CodeQDA – Gerlan Silva">
+<meta property="og:description" content="Análise qualitativa interpretativa, local e sem inteligência artificial.">
+<meta property="og:image" content="https://gerlansilva.github.io/projetos/ferramentas/codeqda/cover.jpg">
 <meta property="og:site_name" content="Gerlan Silva">
 <meta property="og:image:height" content="420">
 <meta property="og:image:width" content="1200">
@@ -348,9 +348,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#o-que-é" id="toc-o-que-é" class="nav-link active" data-scroll-target="#o-que-é">O que é</a></li>
-  <li><a href="#como-funciona" id="toc-como-funciona" class="nav-link" data-scroll-target="#como-funciona">Como funciona</a></li>
   <li><a href="#recursos-principais" id="toc-recursos-principais" class="nav-link" data-scroll-target="#recursos-principais">Recursos principais</a></li>
-  <li><a href="#requisitos-e-instalação" id="toc-requisitos-e-instalação" class="nav-link" data-scroll-target="#requisitos-e-instalação">Requisitos e instalação</a></li>
+  <li><a href="#como-funciona" id="toc-como-funciona" class="nav-link" data-scroll-target="#como-funciona">Como funciona</a></li>
   <li><a href="#acesso-à-ferramenta" id="toc-acesso-à-ferramenta" class="nav-link" data-scroll-target="#acesso-à-ferramenta">Acesso à ferramenta</a></li>
   </ul>
 </nav>
@@ -361,8 +360,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Codificando</h1>
-<p class="subtitle lead">CAQDAS local para análise qualitativa de dados.</p>
+<h1 class="title">CodeQDA</h1>
+<p class="subtitle lead">Análise qualitativa interpretativa, local e sem inteligência artificial.</p>
   <div class="quarto-categories">
     <div class="quarto-category">Ferramentas para pesquisa qualitativa</div>
   </div>
@@ -389,38 +388,34 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="proj-intro">
-<p><img src="logo.png" align="right" width="30%" class="proj-featured" alt="Codificando"></p>
-<p>O Codificando é um ambiente de análise qualitativa (CAQDAS) para codificar entrevistas, documentos e notas diretamente sobre a página do PDF. Foi feito para pesquisas que precisam de codebook, trechos, consultas e relatórios sem enviar os dados para fora da máquina.</p>
+<p><img src="logo.png" align="right" width="30%" class="proj-featured" alt="CodeQDA"></p>
+<p>O CodeQDA é um ambiente de análise qualitativa para pesquisadores das Ciências Humanas. Você lê o material, marca trechos, dá nomes a eles, escreve o que foi pensando e desenha as ligações num mapa que pode ir para o artigo. O programa não impõe um método nem sugere interpretações: quem analisa é você.</p>
 </div>
 <section id="o-que-é" class="level2">
 <h2 class="anchored" data-anchor-id="o-que-é">O que é</h2>
-<p>O aplicativo é construído em <strong>Tauri 2</strong>, com núcleo em Rust e interface em React. Toda a base — documentos, códigos, trechos e anotações — fica em arquivos locais, sem conta, servidor ou telemetria. A versão atual é a <strong>0.2.4</strong>.</p>
-</section>
-<section id="como-funciona" class="level2">
-<h2 class="anchored" data-anchor-id="como-funciona">Como funciona</h2>
-<p>O pesquisador cria um projeto, importa os documentos e monta o codebook hierárquico, com cores e definições. A codificação acontece na própria página do PDF: o trecho é selecionado e recebe um ou mais códigos, formando a base para consultas, contagens e relatórios.</p>
+<p>O aplicativo roda em <strong>macOS</strong> (Intel e Apple Silicon) e <strong>Windows</strong> (64 bits), construído em <strong>Tauri 2</strong>, sem conta, sem servidor e sem inteligência artificial. Os documentos não são enviados a nenhum serviço externo; a versão atual é a <strong>0.1.0</strong>, sob licença <strong>PolyForm Noncommercial 1.0.0</strong> (uso não comercial, incluindo pesquisa e ensino).</p>
 </section>
 <section id="recursos-principais" class="level2">
 <h2 class="anchored" data-anchor-id="recursos-principais">Recursos principais</h2>
 <ul>
-<li><strong>Importação</strong> de PDF, DOCX, TXT e RTF;</li>
-<li><strong>Codificação direto na página</strong>, com trechos marcados no documento;</li>
-<li><strong>Codebook hierárquico</strong>, com cores, definições e contagem por código;</li>
-<li><strong>Consultas e relatórios</strong> sobre a frequência e a distribuição dos códigos;</li>
-<li><strong>Comentários e notas</strong> por documento e por trecho;</li>
-<li><strong>Busca</strong> no projeto e nos documentos;</li>
-<li><strong>Dados locais</strong>, sem sincronização ou envio para serviços externos.</li>
+<li><strong>Codificação</strong> em sete modos — aberta, por lista, <em>in vivo</em>, rápida, automática, grifo e comentário — sobre texto e áreas do PDF, com marcação de <strong>contraponto</strong>;</li>
+<li><strong>Organização dos códigos</strong>: subcódigos por arrastar e soltar, grupos, junção, separação e comparação;</li>
+<li><strong>Escrita</strong>: comentários em trechos, códigos e documentos, e um <strong>Caderno</strong> cujo texto cita os trechos já com a referência;</li>
+<li><strong>Mapas</strong>: relações nomeadas (<em>favorece</em>, <em>dificulta</em>, <em>contradiz</em>…) exportadas em PNG (300 dpi) ou SVG, em largura de página ou de coluna;</li>
+<li><strong>Conferência e exportação</strong>: listas com filtro, matriz de códigos por documento, busca no projeto, capítulo em Word, livro de códigos, trechos em planilha ou texto e cópia completa do projeto em <code>.codeqda.json</code>.</li>
 </ul>
 </section>
-<section id="requisitos-e-instalação" class="level2">
-<h2 class="anchored" data-anchor-id="requisitos-e-instalação">Requisitos e instalação</h2>
-<p>Há instaladores para <strong>macOS (Apple Silicon)</strong> e <strong>Windows (x64)</strong>, além de um manual em PDF anexado a cada versão. O aplicativo é gratuito e não tem certificado de desenvolvedor: na primeira abertura, o macOS pede para confirmar em <strong>Abrir</strong> e o Windows em <strong>Mais informações → Executar assim mesmo</strong>. Depois disso, o aviso não volta.</p>
+<section id="como-funciona" class="level2">
+<h2 class="anchored" data-anchor-id="como-funciona">Como funciona</h2>
+<p>Cria-se um projeto, importam-se PDF, DOCX, TXT ou MD, e seleciona-se um trecho para apertar <code>N</code> e criar um código. O projeto é guardado em um arquivo <code>.codeqda.json</code> com os documentos inteiros, <strong>sem senha e sem criptografia</strong>: use pseudônimos e guarde-o como guardaria as próprias entrevistas.</p>
 </section>
 <section id="acesso-à-ferramenta" class="level2">
 <h2 class="anchored" data-anchor-id="acesso-à-ferramenta">Acesso à ferramenta</h2>
 <ul>
-<li><strong>Baixar a versão mais recente</strong> — <a href="https://github.com/gerlansilva/codificando/releases/latest">github.com/gerlansilva/codificando/releases/latest</a></li>
-<li><strong>Código-fonte</strong> — <a href="https://github.com/gerlansilva/codificando">github.com/gerlansilva/codificando</a></li>
+<li><strong>Instaladores</strong> — <a href="https://github.com/gerlansilva/CodeQDA/releases">github.com/gerlansilva/CodeQDA/releases</a></li>
+<li><strong>Manual em HTML</strong> — <a href="https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.html">docs/manual/CodeQDA-manual.html</a></li>
+<li><strong>Manual em PDF</strong> — <a href="https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.pdf">docs/manual/CodeQDA-manual.pdf</a></li>
+<li><strong>Código-fonte</strong> — <a href="https://github.com/gerlansilva/CodeQDA">github.com/gerlansilva/CodeQDA</a></li>
 </ul>
 
 

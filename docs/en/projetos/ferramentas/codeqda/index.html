@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Gerlan Silva">
 
-<title>Codificando – Gerlan Silva</title>
+<title>CodeQDA – Gerlan Silva</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -45,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../../site_libs/bootstrap/bootstrap-65daa6021da3d275df31f10c927cc87e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../../site_libs/bootstrap/bootstrap-dark-8cd7645ce19ef2ddea04d62d3cbf6ed7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../../site_libs/bootstrap/bootstrap-65daa6021da3d275df31f10c927cc87e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../../site_libs/bootstrap/bootstrap-e4ea6cb25cd3f209f6a6a1f42a7ffdc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../../site_libs/bootstrap/bootstrap-dark-9b4a8544f31a0e0eeccd02777d22dd7a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../../site_libs/bootstrap/bootstrap-e4ea6cb25cd3f209f6a6a1f42a7ffdc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,17 +67,17 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No se han encontrado resultados",
-    "search-matching-documents-text": "documentos encontrados",
-    "search-copy-link-title": "Copiar el enlace en la búsqueda",
-    "search-hide-matches-text": "Ocultar resultados adicionales",
-    "search-more-match-text": "resultado adicional en este documento",
-    "search-more-matches-text": "resultados adicionales en este documento",
-    "search-clear-button-title": "Borrar",
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
-    "search-label": "Buscar"
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
   }
 }</script>
 <link rel="stylesheet" href="../../../../assets/academicons/css/all.css">
@@ -90,15 +90,15 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../../../../styles.css">
-<meta property="og:title" content="Codificando – Gerlan Silva">
-<meta property="og:description" content="CAQDAS local para el análisis cualitativo de datos.">
-<meta property="og:image" content="https://gerlansilva.github.io/es/projetos/ferramentas/codificando/cover.jpg">
+<meta property="og:title" content="CodeQDA – Gerlan Silva">
+<meta property="og:description" content="Interpretive qualitative analysis, local and without artificial intelligence.">
+<meta property="og:image" content="https://gerlansilva.github.io/en/projetos/ferramentas/codeqda/cover.jpg">
 <meta property="og:site_name" content="Gerlan Silva">
 <meta property="og:image:height" content="420">
 <meta property="og:image:width" content="1200">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -272,14 +272,14 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../../../index.html">
     <span class="navbar-title">Gerlan Silva</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -332,9 +332,9 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
-            <div id="quarto-search" class="" title="Buscar"></div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -344,14 +344,13 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">En esta página</h2>
+    <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#qué-es" id="toc-qué-es" class="nav-link active" data-scroll-target="#qué-es">Qué es</a></li>
-  <li><a href="#cómo-funciona" id="toc-cómo-funciona" class="nav-link" data-scroll-target="#cómo-funciona">Cómo funciona</a></li>
-  <li><a href="#recursos-principales" id="toc-recursos-principales" class="nav-link" data-scroll-target="#recursos-principales">Recursos principales</a></li>
-  <li><a href="#requisitos-e-instalación" id="toc-requisitos-e-instalación" class="nav-link" data-scroll-target="#requisitos-e-instalación">Requisitos e instalación</a></li>
-  <li><a href="#acceso-a-la-herramienta" id="toc-acceso-a-la-herramienta" class="nav-link" data-scroll-target="#acceso-a-la-herramienta">Acceso a la herramienta</a></li>
+  <li><a href="#what-it-is" id="toc-what-it-is" class="nav-link active" data-scroll-target="#what-it-is">What it is</a></li>
+  <li><a href="#main-features" id="toc-main-features" class="nav-link" data-scroll-target="#main-features">Main features</a></li>
+  <li><a href="#how-it-works" id="toc-how-it-works" class="nav-link" data-scroll-target="#how-it-works">How it works</a></li>
+  <li><a href="#access-to-the-tool" id="toc-access-to-the-tool" class="nav-link" data-scroll-target="#access-to-the-tool">Access to the tool</a></li>
   </ul>
 </nav>
     </div>
@@ -361,10 +360,10 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Codificando</h1>
-<p class="subtitle lead">CAQDAS local para el análisis cualitativo de datos.</p>
+<h1 class="title">CodeQDA</h1>
+<p class="subtitle lead">Interpretive qualitative analysis, local and without artificial intelligence.</p>
   <div class="quarto-categories">
-    <div class="quarto-category">Herramientas para la investigación cualitativa</div>
+    <div class="quarto-category">Tools for qualitative research</div>
   </div>
   </div>
 
@@ -373,7 +372,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title-meta">
 
     <div>
-    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-heading">Author</div>
     <div class="quarto-title-meta-contents">
              <p>Gerlan Silva </p>
           </div>
@@ -389,38 +388,34 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="proj-intro">
-<p><img src="logo.png" align="right" width="30%" class="proj-featured" alt="Codificando"></p>
-<p>Codificando es un entorno de análisis cualitativo (CAQDAS) para codificar entrevistas, documentos y notas directamente sobre la página del PDF. Fue creado para investigaciones que necesitan un codebook, fragmentos, consultas e informes sin enviar los datos fuera de la máquina.</p>
+<p><img src="logo.png" align="right" width="30%" class="proj-featured" alt="CodeQDA"></p>
+<p>CodeQDA is a qualitative analysis environment for researchers in the Humanities. You read the material, mark excerpts, name them, write down what you are thinking, and draw the connections in a map that can go into the article. The program imposes no method and suggests no interpretations: you are the one analyzing.</p>
 </div>
-<section id="qué-es" class="level2">
-<h2 class="anchored" data-anchor-id="qué-es">Qué es</h2>
-<p>La aplicación está construida en <strong>Tauri 2</strong>, con núcleo en Rust e interfaz en React. Toda la base —documentos, códigos, fragmentos y anotaciones— reside en archivos locales, sin cuenta, servidor ni telemetría. La versión actual es la <strong>0.2.4</strong>.</p>
+<section id="what-it-is" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-is">What it is</h2>
+<p>The app runs on <strong>macOS</strong> (Intel and Apple Silicon) and <strong>Windows</strong> (64-bit), built with <strong>Tauri 2</strong>, with no account, no server and no artificial intelligence. Documents are never sent to any external service. The current version is <strong>0.1.0</strong>, under the <strong>PolyForm Noncommercial 1.0.0</strong> license (noncommercial use, including research and teaching).</p>
 </section>
-<section id="cómo-funciona" class="level2">
-<h2 class="anchored" data-anchor-id="cómo-funciona">Cómo funciona</h2>
-<p>El investigador crea un proyecto, importa los documentos y arma el codebook jerárquico, con colores y definiciones. La codificación ocurre en la propia página del PDF: se selecciona el fragmento y se le asignan uno o más códigos, lo que forma la base para consultas, recuentos e informes.</p>
-</section>
-<section id="recursos-principales" class="level2">
-<h2 class="anchored" data-anchor-id="recursos-principales">Recursos principales</h2>
+<section id="main-features" class="level2">
+<h2 class="anchored" data-anchor-id="main-features">Main features</h2>
 <ul>
-<li><strong>Importación</strong> de PDF, DOCX, TXT y RTF;</li>
-<li><strong>Codificación directamente en la página</strong>, con fragmentos marcados en el documento;</li>
-<li><strong>Codebook jerárquico</strong>, con colores, definiciones y recuento por código;</li>
-<li><strong>Consultas e informes</strong> sobre la frecuencia y la distribución de los códigos;</li>
-<li><strong>Comentarios y notas</strong> por documento y por fragmento;</li>
-<li><strong>Búsqueda</strong> en el proyecto y en los documentos;</li>
-<li><strong>Datos locales</strong>, sin sincronización ni envío a servicios externos.</li>
+<li><strong>Coding</strong> in seven modes — open, list, <em>in vivo</em>, quick, automatic, marginal annotation and comment — over text and PDF areas, with excerpts flagged as <strong>counterpoint</strong>;</li>
+<li><strong>Organizing codes</strong>: drag-and-drop subcodes, groups, merge, split and compare;</li>
+<li><strong>Writing</strong>: comments on excerpts, codes and documents, plus a <strong>Notebook</strong> whose text cites excerpts with their reference;</li>
+<li><strong>Maps</strong>: named relationships (<em>supports</em>, <em>hinders</em>, <em>contradicts</em>…) exported as PNG (300 dpi) or SVG, page or column width;</li>
+<li><strong>Review and export</strong>: filtered lists, code-by-document matrix, project-wide search, a chapter in Word, codebook, excerpts in spreadsheet or text, and a full project copy in <code>.codeqda.json</code>.</li>
 </ul>
 </section>
-<section id="requisitos-e-instalación" class="level2">
-<h2 class="anchored" data-anchor-id="requisitos-e-instalación">Requisitos e instalación</h2>
-<p>Hay instaladores para <strong>macOS (Apple Silicon)</strong> y <strong>Windows (x64)</strong>, además de un manual en PDF adjunto a cada versión. La aplicación es gratuita y no tiene certificado de desarrollador: en la primera apertura, macOS pide confirmar en <strong>Abrir</strong> y Windows en <strong>Más información → Ejecutar de todos modos</strong>. Después de eso, el aviso no vuelve.</p>
+<section id="how-it-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
+<p>Create a project, import PDF, DOCX, TXT or MD files, select an excerpt and press <code>N</code> to create a code. The project is saved as a <code>.codeqda.json</code> file containing the full documents, <strong>without password or encryption</strong>: use pseudonyms and store it as you would store the interviews themselves.</p>
 </section>
-<section id="acceso-a-la-herramienta" class="level2">
-<h2 class="anchored" data-anchor-id="acceso-a-la-herramienta">Acceso a la herramienta</h2>
+<section id="access-to-the-tool" class="level2">
+<h2 class="anchored" data-anchor-id="access-to-the-tool">Access to the tool</h2>
 <ul>
-<li><strong>Descargar la versión más reciente</strong> — <a href="https://github.com/gerlansilva/codificando/releases/latest">github.com/gerlansilva/codificando/releases/latest</a></li>
-<li><strong>Código fuente</strong> — <a href="https://github.com/gerlansilva/codificando">github.com/gerlansilva/codificando</a></li>
+<li><strong>Installers</strong> — <a href="https://github.com/gerlansilva/CodeQDA/releases">github.com/gerlansilva/CodeQDA/releases</a></li>
+<li><strong>Manual (HTML)</strong> — <a href="https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.html">docs/manual/CodeQDA-manual.html</a></li>
+<li><strong>Manual (PDF)</strong> — <a href="https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.pdf">docs/manual/CodeQDA-manual.pdf</a></li>
+<li><strong>Source code</strong> — <a href="https://github.com/gerlansilva/CodeQDA">github.com/gerlansilva/CodeQDA</a></li>
 </ul>
 
 
@@ -456,7 +451,7 @@ ul.task-list li input[type="checkbox"] {
       toggle.setAttribute("aria-checked", "false");
       toggle.classList.add('top-right');
       toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Alternar modo oscuro");
+      toggle.setAttribute("aria-label", "Toggle dark mode");
       toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
@@ -489,7 +484,7 @@ ul.task-list li input[type="checkbox"] {
       const container = window.document.createElement(hasBanner ? "div" : "header");
       if (hasBanner) {
         container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Alternar modo oscuro");
+        container.setAttribute("aria-label", "Toggle dark mode");
       }
       container.classList.add('quarto-color-scheme-toggle-container');
       container.appendChild(toggle);
@@ -519,12 +514,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copiado");
+      button.setAttribute("title", "Copied!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copiado");
+        button.setAttribute("data-bs-title", "Copied!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -992,7 +987,7 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
