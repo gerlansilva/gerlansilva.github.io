@@ -35,4 +35,4 @@ Al consultar la producción científica de eventos, percibo cómo las actas, las
 
 Fue de esa inquietud, asociada a mi interés por la Ciencia de la Información y por los estudios métricos, que comencé a desarrollar, por iniciativa propia, acervos digitales orientados a la memoria científica. No se trata de un único proyecto ni de etapas de mi tesis: cada iniciativa posee un objeto, un conjunto documental y desafíos específicos. El propósito común es tornar los registros más accesibles, contextualizados y menos vulnerables al olvido y a la pérdida de referencias.
 
-En paralelo, desarrollo herramientas de código abierto para el trabajo cualitativo — lectura y fichas de lectura de textos, codificación de datos y gestión de referencias — pensadas para funcionar localmente, con los datos bajo control del investigador.
+En paralelo, desarrollo herramientas para el trabajo cualitativo — lectura y fichas de lectura de textos, codificación de datos y gestión de referencias — pensadas para funcionar localmente o en un repositorio propio, con los datos bajo control del investigador.

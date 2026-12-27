@@ -35,4 +35,4 @@ When I consult the scientific production of events, I notice how proceedings, pa
 
 It was from this concern, associated with my interest in Information Science and metric studies, that I began to develop, on my own initiative, digital archives dedicated to scientific memory. This is neither a single project nor stages of my doctoral dissertation: each initiative has its own object, documentary set and specific challenges. The common purpose is to make the records more accessible, contextualized and less vulnerable to oblivion and to the loss of references.
 
-In parallel, I develop open-source tools for qualitative work — reading and annotating texts, coding data and managing references — designed to run locally, with the data under the researcher's control.
+In parallel, I develop tools for qualitative work — reading and annotating texts, coding data and managing references — designed to run locally or in the researcher's own repository, with the data under their control.

@@ -1,0 +1,39 @@
+---
+title: "CodeQDA"
+subtitle: "Análise qualitativa interpretativa, local e sem inteligência artificial."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Ferramentas para pesquisa qualitativa"]
+toc: true
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="CodeQDA">
+
+O CodeQDA é um ambiente de análise qualitativa para pesquisadores das Ciências Humanas. Você lê o material, marca trechos, dá nomes a eles, escreve o que foi pensando e desenha as ligações num mapa que pode ir para o artigo. O programa não impõe um método nem sugere interpretações: quem analisa é você.
+
+:::
+
+## O que é
+
+O aplicativo roda em **macOS** (Intel e Apple Silicon) e **Windows** (64 bits), construído em **Tauri 2**, sem conta, sem servidor e sem inteligência artificial. Os documentos não são enviados a nenhum serviço externo; a versão atual é a **0.1.0**, sob licença **PolyForm Noncommercial 1.0.0** (uso não comercial, incluindo pesquisa e ensino).
+
+## Recursos principais
+
+- **Codificação** em sete modos — aberta, por lista, *in vivo*, rápida, automática, grifo e comentário — sobre texto e áreas do PDF, com marcação de **contraponto**;
+- **Organização dos códigos**: subcódigos por arrastar e soltar, grupos, junção, separação e comparação;
+- **Escrita**: comentários em trechos, códigos e documentos, e um **Caderno** cujo texto cita os trechos já com a referência;
+- **Mapas**: relações nomeadas (*favorece*, *dificulta*, *contradiz*…) exportadas em PNG (300 dpi) ou SVG, em largura de página ou de coluna;
+- **Conferência e exportação**: listas com filtro, matriz de códigos por documento, busca no projeto, capítulo em Word, livro de códigos, trechos em planilha ou texto e cópia completa do projeto em `.codeqda.json`.
+
+## Como funciona
+
+Cria-se um projeto, importam-se PDF, DOCX, TXT ou MD, e seleciona-se um trecho para apertar `N` e criar um código. O projeto é guardado em um arquivo `.codeqda.json` com os documentos inteiros, **sem senha e sem criptografia**: use pseudônimos e guarde-o como guardaria as próprias entrevistas.
+
+## Acesso à ferramenta
+
+- **Instaladores** — [github.com/gerlansilva/CodeQDA/releases](https://github.com/gerlansilva/CodeQDA/releases)
+- **Manual em HTML** — [docs/manual/CodeQDA-manual.html](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.html)
+- **Manual em PDF** — [docs/manual/CodeQDA-manual.pdf](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.pdf)
+- **Código-fonte** — [github.com/gerlansilva/CodeQDA](https://github.com/gerlansilva/CodeQDA)

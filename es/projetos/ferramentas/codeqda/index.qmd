@@ -1,0 +1,40 @@
+---
+title: "CodeQDA"
+subtitle: "Análisis cualitativo interpretativo, local y sin inteligencia artificial."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Herramientas para la investigación cualitativa"]
+toc: true
+lang: es
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="CodeQDA">
+
+CodeQDA es un entorno de análisis cualitativo para investigadores de las Ciencias Humanas. Usted lee el material, marca fragmentos, les da nombre, escribe lo que ha pensado y dibuja las conexiones en un mapa que puede ir al artículo. El programa no impone un método ni sugiere interpretaciones: quien analiza es usted.
+
+:::
+
+## Qué es
+
+La aplicación funciona en **macOS** (Intel y Apple Silicon) y **Windows** (64 bits), construida en **Tauri 2**, sin cuenta, sin servidor y sin inteligencia artificial. Los documentos no se envían a ningún servicio externo. La versión actual es la **0.1.0**, bajo licencia **PolyForm Noncommercial 1.0.0** (uso no comercial, incluidos investigación y enseñanza).
+
+## Recursos principales
+
+- **Codificación** en siete modos — abierta, por lista, *in vivo*, rápida, automática, glosa y comentario — sobre texto y áreas del PDF, con la opción de marcar un fragmento como **contrapunto**;
+- **Organización de los códigos**: subcódigos arrastrando y soltando, grupos, unión, separación y comparación;
+- **Escritura**: comentarios en fragmentos, códigos y documentos, y un **Cuaderno** cuyo texto cita los fragmentos con su referencia;
+- **Mapas**: relaciones con nombre (*favorece*, *dificulta*, *contradice*…) exportadas en PNG (300 ppp) o SVG, a ancho de página o de columna;
+- **Revisión y exportación**: listas con filtro, matriz de códigos por documento, búsqueda en todo el proyecto, capítulo en Word, libro de códigos, fragmentos en hoja de cálculo o texto y copia completa del proyecto en `.codeqda.json`.
+
+## Cómo funciona
+
+Se crea un proyecto, se importan PDF, DOCX, TXT o MD y se selecciona un fragmento para pulsar `N` y crear un código. El proyecto se guarda en un archivo `.codeqda.json` con los documentos completos, **sin contraseña ni cifrado**: use seudónimos y guárdelo como guardaría las propias entrevistas.
+
+## Acceso a la herramienta
+
+- **Instaladores** — [github.com/gerlansilva/CodeQDA/releases](https://github.com/gerlansilva/CodeQDA/releases)
+- **Manual en HTML** — [docs/manual/CodeQDA-manual.html](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.html)
+- **Manual en PDF** — [docs/manual/CodeQDA-manual.pdf](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.pdf)
+- **Código fuente** — [github.com/gerlansilva/CodeQDA](https://github.com/gerlansilva/CodeQDA)

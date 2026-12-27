@@ -1,0 +1,39 @@
+---
+title: "Kalim"
+subtitle: "Biblioteca acadêmica com PDFs e fichamento no GitHub."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Ferramentas para pesquisa qualitativa"]
+toc: true
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Kalim">
+
+O Kalim é uma biblioteca acadêmica para reunir PDFs, metadados e anotações em um repositório GitHub. O acervo fica em `library.json` e os anexos em `attachments/`, com fichamento, marcações no PDF e exportação no formato que o LitSpace lê.
+
+:::
+
+## O que é
+
+É uma aplicação web estática (React + Vite), sem backend: a comunicação com o GitHub, Crossref, Europe PMC e OpenAlex acontece no navegador. O nome vem da ideia de uma estante de leitura pessoal, em que o material fica organizado e sob controle de quem pesquisa.
+
+## Como funciona
+
+Depois de conectar um repositório, o Kalim grava a biblioteca na branch escolhida. Os PDFs são renomeados de forma organizada e cada salvamento vira um commit; quando um item ou anexo é removido, o arquivo é apagado do repositório e o `library.json` é atualizado em um novo commit. A gravação usa o `sha` do `library.json`, o que evita sobrescritas silenciosas quando a biblioteca é editada em outro dispositivo ou aba.
+
+## Recursos principais
+
+- **Biblioteca no GitHub**, com PDFs em `attachments/` e histórico de commits;
+- **Enriquecimento de metadados** por Crossref, Europe PMC e OpenAlex (campos objetivos), sem usar campos gerados por IA do OpenAlex;
+- **Entrada de referências** por DOI, URL, PMID, BibTeX, RIS, CSL JSON, busca por título/autor/tema e importação de Zotero;
+- **Leitor de PDF** com destaque, sublinhado, tachado, notas, sumário e busca no texto;
+- **Fichamento e síntese**: status de leitura, fichamento estruturado, tags, pastas e matriz de síntese por trechos marcados;
+- **Exportação** em CSV (LitSpace/SpaceCite), JSON LitSpace, BibTeX, RIS e CSL JSON;
+- **Modo local**, para demonstração sem conectar o GitHub.
+
+## Acesso à ferramenta
+
+- **Kalim (versão web)** — [gerlansilva.github.io/Kalim](https://gerlansilva.github.io/Kalim/)
+- **Código-fonte** — [github.com/gerlansilva/Kalim](https://github.com/gerlansilva/Kalim)

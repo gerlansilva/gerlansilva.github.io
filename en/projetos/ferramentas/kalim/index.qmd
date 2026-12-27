@@ -1,0 +1,40 @@
+---
+title: "Kalim"
+subtitle: "Academic library with PDFs and note-taking on GitHub."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Tools for qualitative research"]
+toc: true
+lang: en
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Kalim">
+
+Kalim is an academic library for keeping PDFs, metadata and notes in a GitHub repository. The collection lives in `library.json` and attachments in `attachments/`, with structured notes, PDF highlights and export in the format read by LitSpace.
+
+:::
+
+## What it is
+
+It is a static web application (React + Vite), with no backend: communication with GitHub, Crossref, Europe PMC and OpenAlex happens in the browser. The name evokes a personal reading shelf, where material stays organized and under the researcher's control.
+
+## How it works
+
+After connecting a repository, Kalim saves the library to the chosen branch. PDFs are renamed in an organized way and each save becomes a commit; when an item or attachment is removed, the file is deleted from the repository and `library.json` is updated in a new commit. Saving uses the `library.json` `sha`, which prevents silent overwrites when the library is edited on another device or tab.
+
+## Main features
+
+- **Library on GitHub**, with PDFs in `attachments/` and commit history;
+- **Metadata enrichment** via Crossref, Europe PMC and OpenAlex (objective fields), without using OpenAlex AI-generated fields;
+- **Reference input** by DOI, URL, PMID, BibTeX, RIS, CSL JSON, title/author/topic search and Zotero import;
+- **PDF reader** with highlight, underline, strikethrough, notes, outline and text search;
+- **Note-taking and synthesis**: reading status, structured notes, tags, folders and a synthesis matrix from marked excerpts;
+- **Export** to CSV (LitSpace/SpaceCite), LitSpace JSON, BibTeX, RIS and CSL JSON;
+- **Local mode**, for demonstration without connecting GitHub.
+
+## Access to the tool
+
+- **Kalim (web version)** — [gerlansilva.github.io/Kalim](https://gerlansilva.github.io/Kalim/)
+- **Source code** — [github.com/gerlansilva/Kalim](https://github.com/gerlansilva/Kalim)

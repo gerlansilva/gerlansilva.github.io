@@ -1,0 +1,40 @@
+---
+title: "CodeQDA"
+subtitle: "Interpretive qualitative analysis, local and without artificial intelligence."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Tools for qualitative research"]
+toc: true
+lang: en
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="CodeQDA">
+
+CodeQDA is a qualitative analysis environment for researchers in the Humanities. You read the material, mark excerpts, name them, write down what you are thinking, and draw the connections in a map that can go into the article. The program imposes no method and suggests no interpretations: you are the one analyzing.
+
+:::
+
+## What it is
+
+The app runs on **macOS** (Intel and Apple Silicon) and **Windows** (64-bit), built with **Tauri 2**, with no account, no server and no artificial intelligence. Documents are never sent to any external service. The current version is **0.1.0**, under the **PolyForm Noncommercial 1.0.0** license (noncommercial use, including research and teaching).
+
+## Main features
+
+- **Coding** in seven modes — open, list, *in vivo*, quick, automatic, marginal annotation and comment — over text and PDF areas, with excerpts flagged as **counterpoint**;
+- **Organizing codes**: drag-and-drop subcodes, groups, merge, split and compare;
+- **Writing**: comments on excerpts, codes and documents, plus a **Notebook** whose text cites excerpts with their reference;
+- **Maps**: named relationships (*supports*, *hinders*, *contradicts*…) exported as PNG (300 dpi) or SVG, page or column width;
+- **Review and export**: filtered lists, code-by-document matrix, project-wide search, a chapter in Word, codebook, excerpts in spreadsheet or text, and a full project copy in `.codeqda.json`.
+
+## How it works
+
+Create a project, import PDF, DOCX, TXT or MD files, select an excerpt and press `N` to create a code. The project is saved as a `.codeqda.json` file containing the full documents, **without password or encryption**: use pseudonyms and store it as you would store the interviews themselves.
+
+## Access to the tool
+
+- **Installers** — [github.com/gerlansilva/CodeQDA/releases](https://github.com/gerlansilva/CodeQDA/releases)
+- **Manual (HTML)** — [docs/manual/CodeQDA-manual.html](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.html)
+- **Manual (PDF)** — [docs/manual/CodeQDA-manual.pdf](https://gerlansilva.github.io/CodeQDA/docs/manual/CodeQDA-manual.pdf)
+- **Source code** — [github.com/gerlansilva/CodeQDA](https://github.com/gerlansilva/CodeQDA)

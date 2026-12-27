@@ -1,0 +1,40 @@
+---
+title: "Kalim"
+subtitle: "Biblioteca académica con PDF y fichado en GitHub."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Herramientas para investigación cualitativa"]
+toc: true
+lang: es
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Kalim">
+
+Kalim es una biblioteca académica para reunir PDF, metadatos y anotaciones en un repositorio de GitHub. El acervo queda en `library.json` y los anexos en `attachments/`, con fichado, marcas en el PDF y exportación en el formato que lee LitSpace.
+
+:::
+
+## Qué es
+
+Es una aplicación web estática (React + Vite), sin backend: la comunicación con GitHub, Crossref, Europe PMC y OpenAlex ocurre en el navegador. El nombre evoca una estantería personal de lectura, donde el material permanece organizado y bajo control de quien investiga.
+
+## Cómo funciona
+
+Después de conectar un repositorio, Kalim guarda la biblioteca en la rama elegida. Los PDF se renombran de forma organizada y cada guardado se convierte en un commit; cuando se elimina un ítem o un anexo, el archivo se borra del repositorio y `library.json` se actualiza en un nuevo commit. El guardado usa el `sha` de `library.json`, lo que evita sobrescrituras silenciosas cuando la biblioteca se edita en otro dispositivo o pestaña.
+
+## Recursos principales
+
+- **Biblioteca en GitHub**, con PDF en `attachments/` e historial de commits;
+- **Enriquecimiento de metadatos** mediante Crossref, Europe PMC y OpenAlex (campos objetivos), sin usar campos generados por IA de OpenAlex;
+- **Entrada de referencias** por DOI, URL, PMID, BibTeX, RIS, CSL JSON, búsqueda por título/autor/tema e importación desde Zotero;
+- **Lector de PDF** con resaltado, subrayado, tachado, notas, índice y búsqueda en el texto;
+- **Fichado y síntesis**: estado de lectura, fichado estructurado, etiquetas, carpetas y matriz de síntesis por fragmentos marcados;
+- **Exportación** en CSV (LitSpace/SpaceCite), JSON de LitSpace, BibTeX, RIS y CSL JSON;
+- **Modo local**, para demostración sin conectar GitHub.
+
+## Acceso a la herramienta
+
+- **Kalim (versión web)** — [gerlansilva.github.io/Kalim](https://gerlansilva.github.io/Kalim/)
+- **Código fuente** — [github.com/gerlansilva/Kalim](https://github.com/gerlansilva/Kalim)
