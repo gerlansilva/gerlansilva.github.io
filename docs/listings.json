@@ -1,29 +1,23 @@
 [
   {
-    "listing": "/en/projetos/index.html",
-    "items": [
-      "/en/projetos/memoria/conferencia-1999/index.html",
-      "/en/projetos/memoria/eiem/index.html",
-      "/en/projetos/memoria/gt19/index.html",
-      "/en/projetos/memoria/sipem/index.html",
-      "/en/projetos/ferramentas/codeqda/index.html",
-      "/en/projetos/ferramentas/litspace/index.html",
-      "/en/projetos/ferramentas/coffeedown/index.html",
-      "/en/projetos/ferramentas/kalim/index.html",
-      "/en/projetos/ferramentas/penso/index.html",
-      "/en/projetos/ferramentas/investigando/index.html"
-    ]
-  },
-  {
     "listing": "/en/apresentacoes/index.html",
     "items": [
       "/en/apresentacoes/anped-sudeste-2026/index.html"
     ]
   },
   {
-    "listing": "/apresentacoes/index.html",
+    "listing": "/projetos/index.html",
     "items": [
-      "/apresentacoes/anped-sudeste-2026/index.html"
+      "/projetos/memoria/conferencia-1999/index.html",
+      "/projetos/memoria/eiem/index.html",
+      "/projetos/memoria/gt19/index.html",
+      "/projetos/memoria/sipem/index.html",
+      "/projetos/ferramentas/codeqda/index.html",
+      "/projetos/ferramentas/litspace/index.html",
+      "/projetos/ferramentas/coffeedown/index.html",
+      "/projetos/ferramentas/kalim/index.html",
+      "/projetos/ferramentas/penso/index.html",
+      "/projetos/ferramentas/investigando/index.html"
     ]
   },
   {
@@ -48,18 +42,24 @@
     ]
   },
   {
-    "listing": "/projetos/index.html",
+    "listing": "/apresentacoes/index.html",
     "items": [
-      "/projetos/memoria/conferencia-1999/index.html",
-      "/projetos/memoria/eiem/index.html",
-      "/projetos/memoria/gt19/index.html",
-      "/projetos/memoria/sipem/index.html",
-      "/projetos/ferramentas/codeqda/index.html",
-      "/projetos/ferramentas/litspace/index.html",
-      "/projetos/ferramentas/coffeedown/index.html",
-      "/projetos/ferramentas/kalim/index.html",
-      "/projetos/ferramentas/penso/index.html",
-      "/projetos/ferramentas/investigando/index.html"
+      "/apresentacoes/anped-sudeste-2026/index.html"
+    ]
+  },
+  {
+    "listing": "/en/projetos/index.html",
+    "items": [
+      "/en/projetos/memoria/conferencia-1999/index.html",
+      "/en/projetos/memoria/eiem/index.html",
+      "/en/projetos/memoria/gt19/index.html",
+      "/en/projetos/memoria/sipem/index.html",
+      "/en/projetos/ferramentas/codeqda/index.html",
+      "/en/projetos/ferramentas/litspace/index.html",
+      "/en/projetos/ferramentas/coffeedown/index.html",
+      "/en/projetos/ferramentas/kalim/index.html",
+      "/en/projetos/ferramentas/penso/index.html",
+      "/en/projetos/ferramentas/investigando/index.html"
     ]
   }
 ]
