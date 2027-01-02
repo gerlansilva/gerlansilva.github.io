@@ -45,4 +45,4 @@ Ao consultar a produção científica de eventos, percebo como os anais, os trab
 
 Foi dessa inquietação, associada ao meu interesse pela Ciência da Informação e pelos estudos métricos, que comecei a desenvolver, por iniciativa própria, acervos digitais voltados à memória científica. Não se trata de um único projeto nem de etapas da minha tese: cada iniciativa possui um objeto, um conjunto documental e desafios específicos. O propósito comum é tornar os registros mais acessíveis, contextualizados e menos vulneráveis ao esquecimento e à perda de referências.
 
-Em paralelo, desenvolvo ferramentas para o trabalho qualitativo — leitura e fichamento de textos, codificação de dados e gestão de referências — pensadas para rodar localmente ou em repositório próprio, com os dados sob controle do pesquisador.
+Em paralelo, desenvolvo ferramentas de pesquisa — leitura e fichamento de textos, codificação de dados e gestão de referências — pensadas para rodar localmente ou em repositório próprio, com os dados sob controle do pesquisador.
