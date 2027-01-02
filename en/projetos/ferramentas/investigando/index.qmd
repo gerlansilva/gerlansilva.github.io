@@ -1,0 +1,32 @@
+---
+title: "Investigando"
+subtitle: "Software for doing data investigations at school."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Tools for qualitative research"]
+toc: true
+lang: en
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Investigando">
+
+Investigando brings together the steps of the investigative cycle (Problem, Plan, Data, Analysis and Conclusion) and the TinkerPlots way of working.
+
+:::
+
+## What it is
+
+Students build tables, separate and stack points in plots, simulate chance situations and write what they found. It is designed for elementary and middle school, in Brazilian Portuguese.
+
+## Main features
+
+- Step-by-step investigation with the class question always visible;
+- Own tables, ready-made datasets or CSV files;
+- Plots explored by dragging points;
+- Chance simulations and a teacher mode.
+
+## Access
+
+- [Source code](https://github.com/gerlansilva/investigando)

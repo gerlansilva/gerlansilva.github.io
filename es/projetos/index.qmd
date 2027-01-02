@@ -1,6 +1,6 @@
 ---
 title: "Proyectos"
-subtitle: "Acervos digitales de memoria científica y herramientas para la investigación cualitativa."
+subtitle: "Acervos digitales de memoria científica y herramientas de investigación."
 lang: es
 listing:
   - id: memoria
@@ -9,13 +9,24 @@ listing:
     fields: [image, title, subtitle]
     sort: "title"
   - id: ferramentas
-    contents: "ferramentas/*/index.qmd"
+    contents:
+      - ferramentas/codeqda/index.qmd
+      - ferramentas/litspace/index.qmd
+      - ferramentas/coffeedown/index.qmd
+      - ferramentas/kalim/index.qmd
+      - ferramentas/penso/index.qmd
+      - ferramentas/investigando/index.qmd
     type: grid
     fields: [image, title, subtitle]
-    sort: "title"
+    sort: false
 page-layout: full
 toc: false
 ---
+
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/pose-computador.png" alt="">
+```
+
 
 <p class="nota-andamento">Todos los proyectos están en curso.</p>
 
@@ -24,7 +35,7 @@ toc: false
 ::: {#memoria}
 :::
 
-## Herramientas para la investigación cualitativa
+## Herramientas de investigación
 
 ::: {#ferramentas}
 :::

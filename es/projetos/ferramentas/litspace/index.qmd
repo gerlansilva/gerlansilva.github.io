@@ -1,0 +1,32 @@
+---
+title: "LitSpace"
+subtitle: "Mapas bibliométricos para explorar la literatura científica."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Herramientas para investigación cualitativa"]
+toc: true
+lang: es
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="LitSpace">
+
+LitSpace crea mapas bibliométricos a partir de datos de Scopus, Web of Science, RIS, OpenAlex y Crossref.
+
+:::
+
+## Qué es
+
+Los elementos que aparecen juntos quedan cerca y se agrupan en clústeres. El programa se inspiró en VOSviewer, sin ser una copia ni tener relación con él.
+
+## Funciones principales
+
+- Mapas de coautoría, palabras clave, términos y citación directa;
+- Acoplamiento bibliográfico y cocitación;
+- Análisis del corpus en el tiempo, elementos puente y métricas.
+
+## Acceso a la herramienta
+
+- [Versión web](https://literaturespace.pages.dev/)
+- [Código fuente](https://github.com/gerlansilva/LitSpace)

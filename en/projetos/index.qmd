@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-subtitle: "Digital archives of scientific memory and tools for qualitative research."
+subtitle: "Digital archives of scientific memory and research tools."
 lang: en
 listing:
   - id: memoria
@@ -9,13 +9,24 @@ listing:
     fields: [image, title, subtitle]
     sort: "title"
   - id: ferramentas
-    contents: "ferramentas/*/index.qmd"
+    contents:
+      - ferramentas/codeqda/index.qmd
+      - ferramentas/litspace/index.qmd
+      - ferramentas/coffeedown/index.qmd
+      - ferramentas/kalim/index.qmd
+      - ferramentas/penso/index.qmd
+      - ferramentas/investigando/index.qmd
     type: grid
     fields: [image, title, subtitle]
-    sort: "title"
+    sort: false
 page-layout: full
 toc: false
 ---
+
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/pose-computador.png" alt="">
+```
+
 
 <p class="nota-andamento">All projects are in progress.</p>
 
@@ -24,7 +35,7 @@ toc: false
 ::: {#memoria}
 :::
 
-## Tools for qualitative research
+## Research tools
 
 ::: {#ferramentas}
 :::

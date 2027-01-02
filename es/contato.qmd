@@ -4,6 +4,11 @@ subtitle: "Hablemos de investigación, acervos y educación matemática"
 lang: es
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/icone-carta.png" alt="">
+```
+
+
 ## Dónde encontrarme
 
 **Correo electrónico:** [gerlanmatfis@gmail.com](mailto:gerlanmatfis@gmail.com)

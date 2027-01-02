@@ -1,12 +1,12 @@
 ---
 title: "Gerlan Silva"
 subtitle: "Doctorando en Educación · UFSCar"
-image: avatar.png
+image: /assets/brand/pose-ola.png
 lang: es
 about:
   template: trestles
   image-width: 16em
-  image-shape: round
+  image-shape: rectangle
   links:
     - text: "{{< ai orcid >}}"
       href: https://orcid.org/0000-0002-9996-9983

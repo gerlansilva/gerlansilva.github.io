@@ -1,26 +1,32 @@
 ---
-title: "Gerlan Silva"
-subtitle: "Doctoral student in Education · Science and Mathematics Education · UFSCar"
-image: ../assets/images/photos/avatar.png
+pagetitle: "Gerlan Silva"
+description-meta: "Research in Statistics Education and research tools."
 lang: en
-about:
-  template: solana
-  image-width: 18em
-  image-shape: round
-  links:
-    - text: "{{< ai orcid >}}"
-      href: https://orcid.org/0000-0002-9996-9983
-    - text: "{{< ai lattes >}}"
-      href: http://lattes.cnpq.br/2364822008221312
-    - text: "{{< ai google-scholar >}}"
-      href: https://scholar.google.com/citations?user=-EJ3_m8AAAAJ&hl=pt-BR
-    - icon: github
-      href: https://github.com/gerlansilva
-page-layout: full
+page-layout: custom
 ---
 
-I am a **doctoral student in Education** in the Science and Mathematics Education research line of the Graduate Program in Education at the Federal University of São Carlos (UFSCar).
-
-I have experience in **systematic reviews** and in **metric studies** (bibliometric and scientometric) in the field of **Statistical Education**, where I investigate the constitution and development of the field in Brazil and Spain. I am currently developing **open-source tools using AI** that can support qualitative research.
-
-<a href="sobre/" class="about-links subtitle">Learn more →</a>
+```{=html}
+<div class="gs-home">
+<section class="gs-hero"><div class="gs-wrap">
+<div class="gs-hero-text"><h1>I research Statistics Education and build tools.</h1><p>Doctoral student in Education at UFSCar.</p>
+<div class="gs-actions"><a class="gs-btn gs-btn-main" href="/en/projetos/"><img src="/assets/brand/icone-pasta.png" alt="" width="30" height="30">See projects</a><a class="gs-btn" href="http://lattes.cnpq.br/2364822008221312"><img src="/assets/brand/icone-curriculo.png" alt="" width="30" height="30">Lattes</a></div></div>
+<img class="gs-hero-img gs-pose" src="/assets/brand/pose-ola.png" alt="Gerlan waving, wearing headphones and holding a coffee">
+</div></section>
+<div class="gs-band"><span>Statistics Education</span><span>Probability</span><span>Scientometrics</span><span>Scientific memory</span></div>
+<div class="gs-wrap">
+<div class="gs-head" id="pesquisas"><h2 class="unanchored">Research</h2><img class="gs-pose" src="/assets/brand/pose-lupa.png" alt=""></div>
+<div class="gs-two">
+<a class="gs-box" href="/en/pesquisas/"><span class="gs-tag">Doctorate · UFSCar · 2024–2028</span><strong>Networks that tell stories of the constitution of the research field in Statistics Education: scientific production and scientific trajectories of Celi Espasandin Lopes and Carmen Batanero</strong><span>Advisor: Cármen Lúcia Brancaglion Passos</span></a>
+<a class="gs-box" href="/en/pesquisas/"><span class="gs-tag">Master’s · UFSC · 2023</span><strong>The state of the art of research on probabilistic education in basic education</strong><span>Advisor: Regina Célia Grando</span></a>
+</div>
+<div class="gs-head" id="publicacoes"><h2 class="unanchored">Publications</h2><img class="gs-pose" src="/assets/brand/pose-livro.png" alt=""></div>
+<div><a class="gs-pub" href="https://doi.org/10.69906/GEPEM.2176-2988.2024.969"><span class="gs-year">2024</span><span>Entre possibilidades e lacunas: um olhar sobre as teses em Educação Probabilística na Escola Básica<em>Boletim GEPEM</em></span></a><a class="gs-pub" href="https://doi.org/10.37001/ripem.v14i3.3821"><span class="gs-year">2024</span><span>A brief historical overview of Probability Theory and the connections with its teaching<em>RIPEM</em></span></a><a class="gs-pub" href="https://doi.org/10.37001/recem.v2i3.3627"><span class="gs-year">2023</span><span>Articulações entre a Pesquisa Narrativa (Auto)Biográfica e as Insubordinações Criativas: um feliz encontro<em>Revista Catarinense de Educação Matemática</em></span></a><a class="gs-pub" href="https://doi.org/10.24220/2318-0870v28e2023a8479"><span class="gs-year">2023</span><span>Mapeamento de teses e dissertações brasileiras sobre Educação Probabilística na Escola Básica<em>Revista de Educação PUC-Campinas</em></span></a><a class="gs-pub" href="https://doi.org/10.26571/reamec.v10i2.13454"><span class="gs-year">2022</span><span>Formação/prática de professores que ensinam estatística, probabilidade e combinatória<em>REAMEC</em></span></a></div>
+<div class="gs-head" id="projetos"><h2 class="unanchored">Tools</h2><img class="gs-pose" src="/assets/brand/pose-computador.png" alt=""></div>
+<div class="gs-tools"><a class="gs-card gs-c1" href="/en/projetos/ferramentas/codeqda/"><strong>CodeQDA</strong><span>Qualitative analysis</span></a><a class="gs-card gs-c2" href="/en/projetos/ferramentas/litspace/"><strong>LitSpace</strong><span>Bibliometric maps</span></a><a class="gs-card gs-c3" href="/en/projetos/ferramentas/coffeedown/"><strong>Coffeedown</strong><span>Writing in Markdown</span></a><a class="gs-card gs-c4" href="/en/projetos/ferramentas/kalim/"><strong>Kalim</strong><span>Library and reading notes</span></a><a class="gs-card gs-c5" href="/en/projetos/ferramentas/penso/"><strong>Penso</strong><span>Concept maps</span></a><a class="gs-card gs-c6" href="/en/projetos/ferramentas/investigando/"><strong>Investigando</strong><span>Research with data at school</span></a></div>
+<div class="gs-head" id="memoria"><h2 class="unanchored">Scientific memory</h2><img class="gs-pose" src="/assets/brand/pose-arquivo.png" alt=""></div>
+<div class="gs-memory"><a class="gs-pill" href="/en/projetos/memoria/sipem/"><strong>SIPEM</strong><span>Seminar proceedings</span></a><a class="gs-pill" href="/en/projetos/memoria/eiem/"><strong>EIEM</strong><span>Meeting archive</span></a><a class="gs-pill" href="/en/projetos/memoria/gt19/"><strong>GT19 ANPEd</strong><span>Mathematics Education</span></a><a class="gs-pill" href="/en/projetos/memoria/conferencia-1999/"><strong>1999 Conference</strong><span>Statistics Education</span></a></div>
+<div class="gs-head" id="apresentacoes"><h2 class="unanchored">Presentations</h2><img class="gs-pose" src="/assets/brand/pose-apresenta.png" alt=""></div>
+<a class="gs-box" href="/en/apresentacoes/anped-sudeste-2026/"><span>ANPEd Sudeste · São Paulo · 2026</span><strong>Estudos métricos na Educação Matemática: lacunas para uma cienciometria da Educação Estatística</strong></a>
+</div>
+</div>
+```

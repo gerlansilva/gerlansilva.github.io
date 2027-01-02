@@ -4,10 +4,15 @@ subtitle: "Investigaciones en Educación Matemática, Estadística y Probabilís
 lang: es
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/pose-lupa.png" alt="">
+```
+
+
 ## Doctorado en Educación
 
 ::: {.research-item}
-### Redes que cuentan historias: un estudio cienciométrico del campo de la Educación Estadística en Brasil y en España
+### Redes que cuentan historias de la constitución del campo de investigación en Educación Estadística: producción científica y trayectorias científicas de Celi Espasandin Lopes y Carmen Batanero
 
 ::: {.research-meta}
 Universidad Federal de São Carlos (UFSCar) · 2024–2028 (previsión)  

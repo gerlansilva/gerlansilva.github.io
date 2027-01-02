@@ -3,6 +3,11 @@ title: "Contato"
 subtitle: "Vamos conversar sobre pesquisa, acervos e educação matemática"
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/icone-carta.png" alt="">
+```
+
+
 ## Onde me encontrar
 
 **E-mail:** [gerlanmatfis@gmail.com](mailto:gerlanmatfis@gmail.com)

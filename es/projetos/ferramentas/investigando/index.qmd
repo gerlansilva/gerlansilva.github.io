@@ -1,0 +1,32 @@
+---
+title: "Investigando"
+subtitle: "Programa para investigar con datos en la escuela."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Herramientas para investigación cualitativa"]
+toc: true
+lang: es
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Investigando">
+
+Investigando une las etapas del ciclo investigativo (Problema, Plan, Datos, Análisis y Conclusión) con la forma de trabajar de TinkerPlots.
+
+:::
+
+## Qué es
+
+El estudiante arma tablas, separa y apila puntos en gráficos, simula situaciones de azar y escribe lo que descubrió. Está pensado para la educación básica, en portugués de Brasil.
+
+## Funciones principales
+
+- Investigación por etapas, con la pregunta de la clase siempre visible;
+- Tablas propias, bases listas o archivos CSV;
+- Gráficos que se exploran arrastrando los puntos;
+- Simulación de sorteos y modo docente.
+
+## Acceso a la herramienta
+
+- [Código fuente](https://github.com/gerlansilva/investigando)

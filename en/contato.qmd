@@ -4,6 +4,11 @@ subtitle: "Let's talk about research, archives and mathematics education"
 lang: en
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/icone-carta.png" alt="">
+```
+
+
 ## Where to find me
 
 **E-mail:** [gerlanmatfis@gmail.com](mailto:gerlanmatfis@gmail.com)

@@ -73,6 +73,7 @@
     var key = sections[norm(url.pathname)];
     if (!key) return;
     a.setAttribute("href", prefix + (key === "home" ? "/" : norm(url.pathname)));
+    a.dataset.sec = key;
     var span = a.querySelector(".menu-text");
     if (span) span.textContent = labels[lang][key];
     else a.textContent = labels[lang][key];

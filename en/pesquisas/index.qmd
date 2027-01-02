@@ -4,10 +4,15 @@ subtitle: "Investigations in Mathematics, Statistical and Probabilistic Educatio
 lang: en
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/pose-lupa.png" alt="">
+```
+
+
 ## Doctoral degree in Education
 
 ::: {.research-item}
-### Networks that tell stories: a scientometric study of the field of Statistical Education in Brazil and Spain
+### Networks that tell stories of the constitution of the research field in Statistics Education: scientific production and scientific trajectories of Celi Espasandin Lopes and Carmen Batanero
 
 ::: {.research-meta}
 Federal University of São Carlos (UFSCar) · 2024–2028 (expected)  

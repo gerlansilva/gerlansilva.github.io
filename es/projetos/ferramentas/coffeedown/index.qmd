@@ -1,0 +1,33 @@
+---
+title: "Coffeedown"
+subtitle: "Editor Markdown para tesis y otros textos académicos."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Herramientas para investigación cualitativa"]
+toc: true
+lang: es
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="Coffeedown">
+
+Coffeedown funciona en el navegador, sin instalar nada, y muestra el texto formateado junto a lo que se escribe.
+
+:::
+
+## Qué es
+
+El nombre viene del café tomado en las madrugadas de lectura y escritura. Los textos se guardan en el propio navegador.
+
+## Funciones principales
+
+- Plantillas de tesis, artículo, proyecto y otros documentos;
+- Citas en ABNT y APA, entre otros estilos;
+- Figuras, tablas, ecuaciones y referencias cruzadas;
+- Importa Word y exporta PDF, Word, HTML y Markdown.
+
+## Acceso a la herramienta
+
+- [Abrir el editor](https://coffeedown.pages.dev/app/)
+- [Código fuente](https://github.com/gerlansilva/coffeedown)

@@ -14,9 +14,11 @@ website:
   open-graph: true
 
   navbar:
-    background: "#14335A"
-    foreground: "#ffffff"
+    background: "#FFFBF1"
+    foreground: "#6B3511"
     title: "Gerlan Silva"
+    logo: assets/brand/icone-rosto.png
+    logo-alt: "Gerlan Silva"
     search: true
     right:
       - text: Início
@@ -44,9 +46,7 @@ website:
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: cosmo
+    theme: cosmo
     css: styles.css
     include-after-body: footer.html
     toc: false

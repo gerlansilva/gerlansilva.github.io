@@ -7,6 +7,11 @@ toc-depth: 2
 toc-location: right
 ---
 
+```{=html}
+<img class="gs-title-pose gs-pose" src="/assets/brand/pose-livro.png" alt="">
+```
+
+
 La producción académica está organizada por tipo de documento. Consulte también el <a href="https://orcid.org/0000-0002-9996-9983"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a> y el <a href="http://lattes.cnpq.br/2364822008221312"><i class="ai ai-lattes" aria-hidden="true"></i> Currículo Lattes</a>.
 
 ## Artículos en revistas

@@ -1,0 +1,32 @@
+---
+title: "LitSpace"
+subtitle: "Bibliometric maps to explore the scientific literature."
+author: "Gerlan Silva"
+image: cover.jpg
+categories: ["Tools for qualitative research"]
+toc: true
+lang: en
+---
+
+::: {.proj-intro}
+
+<img src="logo.png" align="right" width="30%" class="proj-featured" alt="LitSpace">
+
+LitSpace draws bibliometric maps from Scopus, Web of Science, RIS, OpenAlex and Crossref data.
+
+:::
+
+## What it is
+
+Items that appear together are placed close to each other and grouped into clusters. It was inspired by VOSviewer, but it is neither a copy of it nor related to it.
+
+## Main features
+
+- Co-authorship, keyword, term and direct citation maps;
+- Bibliographic coupling and co-citation;
+- Corpus analyses over time, bridge items and metrics.
+
+## Access
+
+- [Web version](https://literaturespace.pages.dev/)
+- [Source code](https://github.com/gerlansilva/LitSpace)
